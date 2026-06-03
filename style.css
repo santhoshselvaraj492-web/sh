@@ -1,0 +1,181 @@
+
+*{
+    margin: 0;
+}
+
+.nav{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    font-size: 30px;
+    background-color: brown;
+    
+}.sin{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    width: 11%;
+    height: 33px;
+}
+.nav2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: brown;
+    font-size:28px;
+    color: white;
+}
+.all{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 100;
+    font-size: 31px;
+    margin: 10px
+
+}
+.fistbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+.fone{
+    border-style: solid;
+    border-radius: 18px;
+    height: 47px;
+    width: 159px;
+    /* width: 140px;
+    height: 20px;
+    text-align: center; */
+}
+.imgbox1{
+    margin-top: 32px;
+    padding-left: 104px;
+}
+.box1{
+    font-size: 29px;
+    margin-top: 18px;
+    padding-left: 105px;
+    color: darkred;
+}
+.fistboxmoney{
+    padding-left: 171px;
+    color: gray;
+    font-size: 25px;
+    border-radius: 12px;
+}
+
+
+
+
+.card1{
+    margin-top: 12px;
+    margin-left: 159px;
+    border-style: solid;
+    width: 103px;
+    height: 36px;
+    border-radius: 10px;
+    background-color: yellow;
+    color: black;
+   
+}
+
+.wholebox{
+    border-style: solid;
+    width: 30%;
+    margin-top: 30px;
+    margin-left: 28px;
+    height: 445px;
+    display: inline-block;
+    border-radius: 10px;
+
+}
+.box2{
+    height: 247px;
+    margin-left: 10pxpx;
+    
+}
+.buttun{  
+     height: 46px;
+    width: 104px;
+     font-size: larger;
+}
+.buttundiv{
+    margin-top: 35px;
+    display: flex;
+    justify-content: end;
+    padding-right: 50px; 
+
+}
+.container{
+      width: 100%;
+      height: 80vh;
+      background-color: black;
+      margin-top: 30px;
+      display: flex;
+
+}
+.container .footer1{
+    color: white;
+    width: 50%;
+    background-color: black;
+    font-size: 10px;
+}
+.container .footer1 .fu{
+
+    padding-left: 126px;
+    margin-top: 140px;
+    font-size: 60px;
+}
+.para{
+    
+    padding-left: 147px;
+    font-size: 36px;
+}
+.container .footer2{
+    color: white;
+   
+}
+.container .footer2 {
+    color: white;
+      margin-top: 31px;
+    padding-left: 31px;
+    font-size: 25px;
+}
+
+
+
+.container .fu1{
+    color: yellow;
+    margin-top: 10px;
+    padding-left: 20px;
+    
+}
+.last{
+    color: white;
+    
+}
+
+
+
+
+
+
+
+   
+  
+    
+     
+     
+
+
+
+
+
+    
+
+    
